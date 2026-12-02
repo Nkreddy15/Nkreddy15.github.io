@@ -1,6 +1,6 @@
 # Nikhil Reddy's portfolio — nkreddy15.com
 
-Black background, fluid animations, project links, research papers and certificate, résumé, and activities. This package is prepared for GitHub Pages. The domain becomes live after the GitHub Pages and Porkbun settings below are completed.
+Black background, fluid animations, project links, research papers, certificates, and activities. This package is prepared for GitHub Pages. The domain becomes live after the GitHub Pages and Porkbun settings below are completed.
 
 ## 1. Create the repository
 
@@ -16,7 +16,7 @@ Public repositories can use GitHub Pages on GitHub Free. The domain remains a se
 
 Extract this ZIP. In the repository, choose Add file → Upload files. Upload the extracted files and the `assets` and `scripts` folders, then commit to `main`.
 
-`index.html` must be at the repository root, beside `styles.css`, `app.js`, `site-data.js`, and `CNAME`. Keep `assets/Nikhil-Reddy-Resume.pdf` with the other assets. Upload the extracted contents rather than the ZIP itself or an enclosing folder.
+`index.html` must be at the repository root, beside `styles.css`, `app.js`, `site-data.js`, and `CNAME`. Upload the extracted contents rather than the ZIP itself or an enclosing folder.
 
 The `.nojekyll` file is included for static publishing. If your computer hides it, the ordinary HTML, CSS, JavaScript, and asset paths still work with GitHub's default branch publishing.
 
